@@ -79,6 +79,6 @@ I document what I break and fix on [Root-Me](https://www.root-me.org/), home lab
 <div align="center">
 
 **📬 Looking for a 2-year alternance (Oct 2027 — Oct 2029) in Cybersecurity & Cloud.**
-**Open to: SOC analyst · DevSecOps · Pentest junior · Security engineer**
+**Open to: SOC analyst · Pentest junior · Red-Team & more**
 
 </div>
