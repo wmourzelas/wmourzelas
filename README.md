@@ -14,11 +14,11 @@
 
 ## 🚀 About me
 
-- 🎓 **Bac+3 Administrateur Systèmes & Réseaux** @ CESI (promo ASR26-1, graduating June 2027)
+- 🎓 **Bac+3 Administrateur Systèmes & Réseaux** @ CESI ( graduating June 2027)
 - 🧪 **Apprentice Security Engineer** @ Talan Hauts-de-France · Secu team · 3 years in
 - 🎯 Heading into a **Master's in Cybersecurity & Cloud Computing (M1 + M2)** — available **October 2027** for a 2-year alternance
 - 🔥 End-game: **offensive security, pentest, red team**
-- 📚 Currently prepping: **AWS Certified Cloud Practitioner** · **Cisco Hacker Ethique**
+- 📚 Currently prepping: **Cisco Hacker Ethique**
 
 ---
 
@@ -61,8 +61,8 @@ cicd_pipeline:
 
 <div align="center">
 
-![Will's GitHub stats](https://github-readme-stats.vercel.app/api?username=WilliWon-K&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WilliWon-K&layout=compact&theme=tokyonight&hide_border=true)
+![Will's GitHub stats](https://github-readme-stats.vercel.app/api?username=wmourzelas&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wmourzelas&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
